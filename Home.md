@@ -1,6 +1,3 @@
 Welcome to the experiments wiki!
 
-Testing if we want to write pitches here:
-
-[[Pitches, november!]]
-
+This is just at test. Nothing here yet.
